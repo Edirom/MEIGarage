@@ -66,7 +66,7 @@ public class ModifierServlet extends HttpServlet {
      */
     @Override
     @GET
-	@Path("/api/v2/modifiers")
+	@Path("ege-webservice/v2/modifiers")
     @Operation(summary = "Get all available conversions", tags = "garage-webservice", description = "Return list of input data types and lists of possible conversions paths", responses = {
             @ApiResponse(
                     description = "List of possible conversions is returned",
@@ -89,7 +89,7 @@ public class ModifierServlet extends HttpServlet {
      */
     @Override
     @POST
-	@Path("/api/v2/modifiers/{input-document-type}/{output-document-type}")
+	@Path("ege-webservice/v2/modifiers/{input-document-type}/{output-document-type}")
     @Operation(summary = "Do conversions", tags = "garage-webservice", description = "Convert files into different data formats",
             parameters = {
                     @Parameter(

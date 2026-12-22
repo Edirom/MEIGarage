@@ -32,9 +32,6 @@ import java.io.IOException;
 public class ValidationServletV2
         extends HttpServlet {
 
-    private static final Logger LOGGER = LogManager
-            .getLogger(ValidationServletV2.class);
-
     private static final long serialVersionUID = 1L;
 
     Validation validation = new Validation();
@@ -51,7 +48,7 @@ public class ValidationServletV2
      * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse response)
      */
     @GET
-    @Path("/api/v2/validations")
+    @Path("ege-webservice/v2/validations")
     @Operation(summary = "Get all available validations", tags = "garage-webservice", description = "Return list of input data types and lists of possible validation paths", responses = {
             @ApiResponse(
                     description = "List of possible validations is returned",
@@ -72,7 +69,7 @@ public class ValidationServletV2
      */
     @Override
     @POST
-    @Path("/api/v2/validations/{input-document-type}")
+    @Path("ege-webservice/v2/validations/{input-document-type}")
     @Operation(summary = "Do validation", tags = "garage-webservice", description = "Validate files of different data formats",
             parameters = {
                     @Parameter(

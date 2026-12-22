@@ -27,7 +27,7 @@ public class InfoServlet extends HttpServlet {
     Info info = new Info();
     @Override
     @GET
-    @Path("/api/v2/info")
+    @Path("ege-webservice/v2/info")
     @Operation(summary = "Get info on webservice", tags = "ege-webservice", description = "Return list of info on webservice", responses = {
             @ApiResponse(
                     description = "List of info is returned",

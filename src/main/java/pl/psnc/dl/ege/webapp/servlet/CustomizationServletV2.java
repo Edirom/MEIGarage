@@ -41,7 +41,7 @@ public class CustomizationServletV2 extends HttpServlet {
      */
     @Override
     @GET
-    @Path("/api/v2/customizations")
+    @Path("ege-webservice/v2/customizations")
     @Operation(summary = "Get all available customizations", tags = "garage-webservice", description = "Return list of input data types and lists of possible customization paths", responses = {
             @ApiResponse(
                     description = "List of possible customizations is returned",
@@ -63,7 +63,7 @@ public class CustomizationServletV2 extends HttpServlet {
      */
     @Override
     @POST
-    @Path("/api/v2/customizations/{customization-setting}/{source}/{customization}")
+    @Path("ege-webservice/v2/customizations/{customization-setting}/{source}/{customization}")
     @Operation(summary = "Do customizations", tags = "garage-webservice", description = "Customize files into different data formats",
             parameters = {
                     @Parameter(
