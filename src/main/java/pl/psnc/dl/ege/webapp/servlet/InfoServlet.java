@@ -19,7 +19,7 @@ import java.io.IOException;
 
 
 
-@WebServlet(name = "InfoServlet", urlPatterns = {"/api/v2/info"})
+@WebServlet(name = "InfoServlet", urlPatterns = {"/info", "/Info"})
 @OpenAPIDefinition(tags = {
         @Tag(name = "ege-webservice", description = "Conversion, Validation and Customization")
 })
@@ -27,7 +27,7 @@ public class InfoServlet extends HttpServlet {
     Info info = new Info();
     @Override
     @GET
-    @Path("ege-webservice/v2/info")
+    @Path("ege-webservice/info")
     @Operation(summary = "Get info on webservice", tags = "ege-webservice", description = "Return list of info on webservice", responses = {
             @ApiResponse(
                     description = "List of info is returned",
