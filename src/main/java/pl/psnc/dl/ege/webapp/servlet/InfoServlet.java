@@ -6,8 +6,6 @@ import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.media.Content;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
 import io.swagger.v3.oas.annotations.tags.Tag;
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
 import pl.psnc.dl.ege.webapp.servlethelpers.Info;
 
 import javax.servlet.ServletException;
@@ -21,7 +19,7 @@ import java.io.IOException;
 
 
 
-@WebServlet(name = "InfoServlet", urlPatterns = {"/Info"})
+@WebServlet(name = "InfoServlet", urlPatterns = {"/api/v2/info"})
 @OpenAPIDefinition(tags = {
         @Tag(name = "ege-webservice", description = "Conversion, Validation and Customization")
 })
@@ -29,7 +27,7 @@ public class InfoServlet extends HttpServlet {
     Info info = new Info();
     @Override
     @GET
-    @Path("ege-webservice/Info")
+    @Path("/api/v2/info")
     @Operation(summary = "Get info on webservice", tags = "ege-webservice", description = "Return list of info on webservice", responses = {
             @ApiResponse(
                     description = "List of info is returned",
